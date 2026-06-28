@@ -1,0 +1,21 @@
+{
+  "name": "gitignore-snippet-genie",
+  "version": "0.1.0",
+  "description": "Generate practical .gitignore snippets by tech stack.",
+  "type": "module",
+  "bin": {
+    "gitignore-snippet-genie": "bin/gitignore-snippet-genie.js",
+    "gitignore-snippet": "bin/gitignore-snippet-genie.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/gitignore-snippet-genie.js --help && node bin/gitignore-snippet-genie.js node macos && node bin/gitignore-snippet-genie.js node python --format json > /tmp/gitignore-snippet-genie.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/gitignore-snippet-genie.json','utf8'))\""
+  },
+  "keywords": ["gitignore", "snippet", "generator", "cli", "developer-tools", "nodejs", "python"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/gitignore-snippet-genie.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/gitignore-snippet-genie/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/gitignore-snippet-genie#readme"
+}
